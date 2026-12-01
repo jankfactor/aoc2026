@@ -4,6 +4,7 @@
 #include <string>
 #include <cassert>
 #include <utility>
+#include <algorithm>
 
 using namespace std;
 

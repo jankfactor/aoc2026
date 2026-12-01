@@ -5,6 +5,7 @@
 #include <string>
 #include <cassert>
 #include <numeric>
+#include <algorithm>
 
 using namespace std;
 
